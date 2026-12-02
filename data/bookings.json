@@ -1,0 +1,13 @@
+{
+    "1": {
+        "booking_id": "1",
+        "guest_id": "029747326",
+        "room_number": "101",
+        "check_in_date": "15-06-2025 11:00",
+        "check_out_date": "20-06-2025 10:00",
+        "status": "confirmed",
+        "is_paid": false,
+        "points_used": 0,
+        "discount_from_points": 0
+    }
+}

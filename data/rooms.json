@@ -1,0 +1,14 @@
+{
+    "101": {
+        "room_number": "101",
+        "room_type": "Generic Room",
+        "price": 250.0,
+        "is_available": false
+    },
+    "202": {
+        "room_number": "202",
+        "room_type": "Double Room",
+        "price": 400.0,
+        "is_available": true
+    }
+}

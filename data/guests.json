@@ -1,0 +1,18 @@
+{
+    "314839218": {
+        "guest_id": "314839218",
+        "name": "aaa",
+        "phone": "0543746099",
+        "guest_type": "regular",
+        "points": 0,
+        "is_paid": false
+    },
+    "029747326": {
+        "guest_id": "029747326",
+        "name": "bbb",
+        "phone": "0533391666",
+        "guest_type": "regular",
+        "points": 0,
+        "is_paid": false
+    }
+}
